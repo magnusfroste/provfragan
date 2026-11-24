@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Provfrågan – SO åk 7–9</title>
+<meta name="description" content="Provfrågan: tio frågor i geografi, historia eller samhällskunskap för åk 7–9, med förklaring efter varje svar och ett provläge utan facit. Gratis, ingen inloggning.">
+<meta name="theme-color" content="#faf7f2">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:title" content="Provfrågan – SO åk 7–9">
+<meta property="og:description" content="Tio frågor i geografi, historia eller samhällskunskap. Förklaring direkt i träningsläget, facit först i provläget.">
+<meta property="og:image" content="og.png">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="styles.css">
+<script src="https://www.skolappar.com/kotten.js" defer></script>
+</head>
+<body>
+
+<div id="startskarm">
+  <div class="sk-inner">
+    <img class="sk-ikon" src="icon-192.png" alt="" width="96" height="96">
+    <h1>Provfrågan</h1>
+    <p class="sk-tagline">Tio frågor i SO – samma sak som läraren förhör på</p>
+    <div class="sk-taggar">
+      <span>Öva</span><span>SO</span><span>Åk 7–9</span>
+    </div>
+    <div class="sk-amnen" id="sk-amnen" role="group" aria-label="Välj ämne"></div>
+    <p class="sk-lage" id="sk-lage">Träningsläge: du får svaret direkt.</p>
+    <button class="sk-play" id="spela" aria-label="Börja Provfrågan">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+      Börja
+    </button>
+    <p class="sk-fot">Gratis · ingen inloggning · skolappar.com</p>
+    <details class="sk-laroplan">
+      <summary>Läroplanskoppling och källor (Lgr22)</summary>
+      <p><b>Geografi, åk 7–9:</b> ”Jordens endogena och exogena processer, samt hur dessa formar och förändrar landskapet.” · ”Vad klimat är och faktorer som påverkar klimatet.”</p>
+      <p><b>Historia, åk 7–9:</b> ”De båda världskrigen, deras orsaker och konsekvenser.” · ”Demokratiseringen i Sverige och framväxten av välfärdssamhället.”</p>
+      <p><b>Samhällskunskap, åk 7–9:</b> ”Sveriges politiska system med Europeiska unionen, riksdag, regering, Sametinget, regioner och kommuner.” · ”FN:s syfte, huvuduppgifter och verksamhet.”</p>
+      <p>Citat: Skolverket, läroplanen för grundskolan (Lgr22), centralt innehåll. Fakta i frågorna är kontrollerade mot riksdagen.se, fn.se, smhi.se och Nationalencyklopedin. Appen tränar att minnas och förklara begrepp som återkommer på prov i SO.</p>
+    </details>
+  </div>
+</div>
+
+<main id="spel" hidden>
+  <header class="hud">
+    <div class="hud-vanster">
+      <span class="kotten-plats" id="kotten-hud-plats" aria-hidden="true"></span>
+      <div class="hud-titel" id="hud-amne">Geografi</div>
+    </div>
+    <div class="hud-mitten">
+      <span class="runda" id="rundtext">Fråga 1 av 10</span>
+      <span class="stjarnor" id="stjarnor" aria-hidden="true"></span>
+    </div>
+    <div class="hud-hoger">
+      <button class="ikon-knapp" id="hjalp" aria-label="Så fungerar det">?</button>
+      <button class="ikon-knapp" id="ljud" aria-label="Ljud på eller av">
+        <svg viewBox="0 0 24 24" aria-hidden="true" id="ljudikon"></svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="brada">
+    <p class="amnesmarke" id="amnesmarke">Geografi</p>
+    <h2 id="fraga">Frågan laddas …</h2>
+    <div class="svar" id="svar" role="group" aria-label="Svarsalternativ"></div>
+  </section>
+
+  <footer class="kotten-rad" id="kottenrad">
+    <span class="kotten-plats" id="kotten-plats"><svg class="kotten-svg" viewBox="0 0 60 60" aria-hidden="true"></svg></span>
+    <span id="kottentext">Läs frågan och tryck på det svar du tror är rätt.</span>
+    <button class="knapp nasta" id="nasta" hidden>Nästa</button>
+  </footer>
+</main>
+
+<div id="overlay" hidden>
+  <div class="ov-inner">
+    <div id="ov-bild"></div>
+    <h2 id="ov-titel"></h2>
+    <p id="ov-text"></p>
+    <div class="ov-lista" id="ov-lista"></div>
+    <div class="ov-knappar">
+      <button class="knapp" id="ov-om" hidden>Byt ämne</button>
+      <button class="knapp stor" id="ov-nasta"></button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
