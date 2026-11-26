@@ -4,7 +4,7 @@ Tio frågor i SO för åk 7–9 – geografi, historia och samhällskunskap – 
 efter varje svar och ett provläge där facit kommer först i slutet.
 
 Statisk app: `public/` serveras av nginx (`Dockerfile`). Inga beroenden, inget byggsteg,
-inga tredjepartsanrop förutom kodsnutten `kotten.js` från skolappar.com.
+inga tredjepartsanrop förutom kodsnutten `kotten.js` från skolappar.org.
 
 - Frågebanken ligger i `public/app.js` (`FRAGOR`) och kontrolleras av `node verify.mjs`:
   fyra unika alternativ per fråga, exakt ett rätt, förklaring, Lgr22-område som hör till ämnet,
