@@ -501,7 +501,7 @@
       ? '<path d="M4 9.5h3.5L12 5.5v13L7.5 14.5H4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.6 7.6 0 0 1 0 11"/>'
       : '<path d="M4 9.5h3.5L12 5.5v13L7.5 14.5H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/>';
     document.getElementById("ljud").setAttribute("aria-label", ljudPa ? "Stäng av ljud" : "Sätt på ljud");
-    if (!ljudPa) { spår("sound_off"); try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) { } }
+    if (!ljudPa) { spår("sound_off"); try { if (window.__rostStopp) window.__rostStopp(); } catch (e) { } }
   }
 
   /* ---------------- Start ---------------- */
