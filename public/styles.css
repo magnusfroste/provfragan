@@ -172,3 +172,6 @@ h1,h2,p{margin:0}
   *{animation:none!important;transition:none!important}
   .svar-knapp:active,.knapp:active,.sk-play:active,.amne-val:active{transform:none}
 }
+/* Skolappar's Kotten home button sits in the top-left corner and replaces the app's own: keep its 80 × 80 px free */
+.hud #kotten-hud,.hud .kotten-hud,.hud #kotten,.hud #kotten-hud-plats{display:none}
+.hud{padding-left:calc(88px + env(safe-area-inset-left))}
